@@ -1,0 +1,3 @@
+kind: Fixed
+body: Fixed `terraform plan` failing with "not found" when a resource was deleted in OpsLevel outside Terraform. The resource is now removed from state and Terraform plans to recreate it. This affects filters, checks, integrations, rubric categories and levels, scorecards, campaigns, infrastructure resources, property definitions, team property definitions, component types, users and webhook actions.
+time: 2026-12-11T20:50:42.000000Z
